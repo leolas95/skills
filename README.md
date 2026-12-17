@@ -4,4 +4,4 @@ This repository collects reusable skills for AI agents. Each skill has its own R
 
 ## Available skills
 
-- [ELI5](skills/eli5/README.md) gives you the big picture of a plan, report, ticket, or concept in plain language.
+- [eli5](skills/eli5/README.md) gives you the big picture of a plan, report, ticket, or concept in plain language.
